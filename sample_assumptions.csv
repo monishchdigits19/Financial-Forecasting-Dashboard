@@ -1,0 +1,4 @@
+Scenario,GrowthRate,COGS_pct,OPEX_pct,SeasonalityBoost
+Base,0.03,0.43,0.28,0.10
+Best,0.06,0.40,0.26,0.14
+Worst,0.00,0.47,0.31,0.06
